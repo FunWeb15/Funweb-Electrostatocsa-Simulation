@@ -1,0 +1,5 @@
+{
+  "name": "ElectroStatic Lab (to be updated)",
+  "description": "A high-fidelity, deterministic educational physics engine simulating electrostatic forces, motion, and charge interactions with real-time visual feedback.",
+  "requestFramePermissions": []
+}
